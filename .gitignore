@@ -1,0 +1,18 @@
+# Dataset - asla gitmez
+data/
+
+# TensorBoard logları
+runs/
+
+# Model ağırlıkları (saklamak istersen bu 2 satırı sil)
+models/
+*.pth
+
+# Jupyter / Python 
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+
+# Sanal ortam
+venv/
+env/
